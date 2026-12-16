@@ -207,7 +207,7 @@ const QUESTIONS = [
     ]
   },
   {
-    question: "Name a player associated with District 13.",
+    question: "Name a Unstable SMP player associated with District 13.",
     answers: [
       { text: "Wemmbu", points: 2 },
       { text: "ParrotX2", points: 3 },
@@ -265,7 +265,7 @@ const QUESTIONS = [
     ]
   },
   {
-    question: "Name a player known for being exceptionally skilled at PvP.",
+    question: "Name a Unstable SMP player known for being exceptionally skilled at PvP.",
     answers: [
       { text: "ClownPierce", points: 2 },
       { text: "Wemmbu", points: 2 },
